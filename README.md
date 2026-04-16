@@ -11,7 +11,10 @@ This project analyzes retail sales and inventory data using Excel, SQL, and Powe
 ## 📈 Key Features
 - Sales Trend Analysis
 - Top Products Identification
-- Profit Calculation using SQL JOIN
+- Profit 
+Retail Sales Dashboard.pbix
+Sales_Data.csv
+ScreenCalculation using SQL JOIN
 - Inventory Management with Low Stock Alert
 
 ## 📌 Insights
